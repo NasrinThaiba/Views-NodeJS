@@ -1,0 +1,17 @@
+nav a {
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.active {
+  background-color: blue;
+  color: white;
+}
+
+ul {
+    color :black;
+}
+
+li {
+    color: blue;
+}
